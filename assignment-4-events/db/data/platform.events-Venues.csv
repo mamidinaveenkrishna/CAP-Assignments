@@ -1,0 +1,4 @@
+ID,name,address,city,capacity,type,amenities,hourlyRate,contactPerson,phone,isActive
+V1000000-0000-0000-0000-000000000001,Hyderabad Convention Centre,Madhapur,Hyderabad,2000,Auditorium,WiFi-Parking-AC,5000.00,Ramesh Kumar,9400000001,true
+V1000000-0000-0000-0000-000000000002,TechHub Conference Hall,Gachibowli,Hyderabad,500,ConferenceHall,WiFi-Projector-AC,2000.00,Priya Sharma,9400000002,true
+V1000000-0000-0000-0000-000000000003,Online Platform,,Virtual,10000,Virtual,Recording-Chat-Polls,500.00,Admin Team,9400000003,true

@@ -1,0 +1,5 @@
+ID,name,company,phone,email,address,city,pincode,gstNumber,tier
+C1000000-0000-0000-0000-000000000001,Anil Mehta,Mehta Traders,9600000001,anil@mehta.com,12 MG Road,Hyderabad,500001,29ABCDE1234F1Z5,Premium
+C1000000-0000-0000-0000-000000000002,Sunita Rao,Rao Enterprises,9600000002,sunita@rao.com,45 Park Lane,Mumbai,400001,27XYZAB5678G2A1,Enterprise
+C1000000-0000-0000-0000-000000000003,Vijay Shah,Shah & Co,9600000003,vijay@shah.com,78 Ring Road,Delhi,110001,07PQRST9012H3B2,Regular
+C1000000-0000-0000-0000-000000000004,Priya Nair,Nair Logistics,9600000004,priya@nair.com,22 Anna Salai,Chennai,600001,33LMNOP3456I4C3,Premium

@@ -1,0 +1,44 @@
+### 1. Get all vehicles
+GET http://localhost:4004/odata/v4/logistics/Vehicles
+
+### 2. Get available vehicles
+GET http://localhost:4004/odata/v4/logistics/Vehicles?$filter=status eq 'Available'
+
+### 3. Get shipments with status InTransit
+GET http://localhost:4004/odata/v4/logistics/Shipments?$filter=status eq 'InTransit'
+
+### 4. Get all shipments for a specific customer
+GET http://localhost:4004/odata/v4/logistics/Shipments?$filter=customerId eq C1000000-0000-0000-0000-000000000001
+
+### 5. Post new shipment
+POST http://localhost:4004/odata/v4/logistics/Shipments
+Content-Type: application/json
+
+{
+    "trackingNumber": "SL-2026-00009",
+    "customerId": "C1000000-0000-0000-0000-000000000001",
+    "driverId": "B1000000-0000-0000-0000-000000000001",
+    "vehicleId": "A1000000-0000-0000-0000-000000000001",
+    "pickupAddress": "12 MG Road",
+    "deliveryAddress": "45 Park Lane",
+    "pickupCity": "Hyderabad",
+    "deliveryCity": "Mumbai",
+    "weight": 300.00,
+    "charges": 3000.00,
+    "estimatedDelivery": "2026-02-15"
+}
+
+### 6. Patch shipment to Delivered
+PATCH http://localhost:4004/odata/v4/logistics/Shipments(D1000000-0000-0000-0000-000000000002)
+Content-Type: application/json
+
+{
+    "status": "Delivered",
+    "deliveredAt": "2026-01-07T16:00:00"
+}
+
+### 7. Get routes between two cities
+GET http://localhost:4004/odata/v4/logistics/Routes?$filter=fromCity eq 'Hyderabad' and toCity eq 'Mumbai'
+
+### 8. Get drivers sorted by rating descending
+GET http://localhost:4004/odata/v4/logistics/Drivers?$orderby=rating desc

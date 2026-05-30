@@ -1,0 +1,5 @@
+ID,name,floor,head,capacity,phone,isActive
+10000000-0000-0000-0000-000000000001,Cardiology,2,Dr. Arjun Sharma,30,040-1111,true
+10000000-0000-0000-0000-000000000002,Neurology,3,Dr. Priya Gupta,25,040-2222,true
+10000000-0000-0000-0000-000000000003,Orthopedics,1,Dr. Suresh Reddy,20,040-3333,true
+10000000-0000-0000-0000-000000000004,Pediatrics,4,Dr. Meena Rao,35,040-4444,true

@@ -1,0 +1,6 @@
+ID,name,email,phone,bio,company,designation,expertise,photoUrl,rating,totalTalks,isActive
+SP000000-0000-0000-0000-000000000001,Rajesh Mehta,rajesh@sap.com,9300000001,SAP expert with 15 years experience,SAP SE,Principal Architect,SAP CAP BTP HANA,https://photos.com/rajesh,4.8,45,true
+SP000000-0000-0000-0000-000000000002,Anita Desai,anita@cloud.com,9300000002,Cloud transformation specialist,Google Cloud,Cloud Architect,GCP Azure AWS,https://photos.com/anita,4.6,32,true
+SP000000-0000-0000-0000-000000000003,Suresh Patel,suresh@ai.com,9300000003,AI and ML practitioner,Microsoft,AI Lead,ML NLP Computer Vision,https://photos.com/suresh,4.9,60,true
+SP000000-0000-0000-0000-000000000004,Kavya Rao,kavya@tech.com,9300000004,Full stack developer and trainer,TCS,Senior Developer,JavaScript React NodeJS,https://photos.com/kavya,4.5,28,true
+SP000000-0000-0000-0000-000000000005,Vikram Singh,vikram@btp.com,9300000005,BTP and integration specialist,Infosys,BTP Consultant,BTP Integration CPI,https://photos.com/vikram,4.7,38,true

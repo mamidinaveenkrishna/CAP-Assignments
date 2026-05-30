@@ -1,0 +1,49 @@
+### 1. Get all doctors
+GET http://localhost:4004/odata/v4/hospital/Doctors
+
+### 2. Get doctors by specialization
+GET http://localhost:4004/odata/v4/hospital/Doctors?$filter=specialization eq 'Cardiology'
+
+### 3. Get appointments by date
+GET http://localhost:4004/odata/v4/hospital/Appointments?$filter=appointmentDate eq 2024-06-01
+
+### 4. Post new patient
+POST http://localhost:4004/odata/v4/hospital/Patients
+Content-Type: application/json
+
+{
+    "firstName": "Teja",
+    "lastName": "Reddy",
+    "dateOfBirth": "1993-04-12",
+    "gender": "Male",
+    "bloodGroup": "O+",
+    "phone": "9111111111",
+    "email": "teja@gmail.com",
+    "address": "Hyderabad",
+    "emergencyContact": "9111111100",
+    "registrationDate": "2024-06-05"
+}
+
+### 5. Post new appointment
+POST http://localhost:4004/odata/v4/hospital/Appointments
+Content-Type: application/json
+
+{
+    "patientId": "30000000-0000-0000-0000-000000000001",
+    "doctorId": "20000000-0000-0000-0000-000000000001",
+    "appointmentDate": "2024-06-10",
+    "appointmentTime": "10:00:00",
+    "reason": "Routine checkup",
+    "fee": 800.00
+}
+
+### 6. Get patients by blood group
+GET http://localhost:4004/odata/v4/hospital/Patients?$filter=bloodGroup eq 'B+'
+
+### 7. Patch appointment status to Completed
+PATCH http://localhost:4004/odata/v4/hospital/Appointments(40000000-0000-0000-0000-000000000001)
+Content-Type: application/json
+
+{
+    "status": "Completed"
+}

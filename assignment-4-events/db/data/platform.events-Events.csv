@@ -1,0 +1,5 @@
+ID,title,description,eventType,venueId,startDate,endDate,startTime,endTime,maxAttendees,registeredCount,ticketPrice,status,organizerName,organizerEmail,tags
+EV000000-0000-0000-0000-000000000001,SAP TechConnect 2026,Annual SAP technology conference,Conference,V1000000-0000-0000-0000-000000000001,2026-03-15,2026-03-16,09:00:00,18:00:00,1000,850,2500.00,Published,EventHub Team,events@eventhub.com,SAP-Technology-Cloud
+EV000000-0000-0000-0000-000000000002,CAP Development Workshop,Hands-on CAP coding workshop,Workshop,V1000000-0000-0000-0000-000000000002,2026-04-10,2026-04-10,10:00:00,17:00:00,50,45,1500.00,Published,SAP India,sap@india.com,CAP-BTP-Workshop
+EV000000-0000-0000-0000-000000000003,Cloud Strategy Seminar,Enterprise cloud adoption seminar,Seminar,V1000000-0000-0000-0000-000000000002,2026-05-20,2026-05-20,14:00:00,17:00:00,100,30,500.00,Draft,Cloud Corp,cloud@corp.com,Cloud-Strategy
+EV000000-0000-0000-0000-000000000004,AI in Business Webinar,Webinar on AI for enterprises,Webinar,V1000000-0000-0000-0000-000000000003,2026-06-05,2026-06-05,11:00:00,13:00:00,500,200,0.00,Published,AI Hub,ai@hub.com,AI-Business-Free

@@ -1,0 +1,6 @@
+ID,firstName,lastName,email,phone,departmentCode,designation,joinDate,salary,officeRoom,isActive
+60000000-0000-0000-0000-000000000001,Ramesh,Kumar,ramesh@tech.edu,9800000001,CS,Full,2005-07-01,120000.00,A101,true
+60000000-0000-0000-0000-000000000002,Lakshmi,Devi,lakshmi@tech.edu,9800000002,EC,Associate,2008-07-01,100000.00,B201,true
+60000000-0000-0000-0000-000000000003,Vijay,Sharma,vijay@tech.edu,9800000003,MB,Distinguished,2000-07-01,150000.00,C301,true
+60000000-0000-0000-0000-000000000004,Anita,Rao,anita@tech.edu,9800000004,CS,Assistant,2015-07-01,80000.00,A102,true
+60000000-0000-0000-0000-000000000005,Sunil,Mehta,sunil@tech.edu,9800000005,EC,Full,2010-07-01,110000.00,B202,true
